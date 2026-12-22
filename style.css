@@ -1,0 +1,50 @@
+    /* ####################################################
+    :: Template Name: Essence - Fashion Ecommerce Template
+    :: Author: Colorlib
+    :: Author URL: https://colorlib.com
+    :: Description: Essence is smart & elegant fashion e-commerce Template. It's suitable for all e-commerce business platform.
+    :: Version: 1.0.0
+    :: Created: April 27, 2018
+    :: Last Updated: May 2, 2018
+    #################################################### */
+
+    /* ---------------------------------------
+    ##### - PLACE YOUR CUSTOM CSS HERE - #####
+    --------------------------------------- */
+
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css');
+
+/* Flex fallback for home category grid before/without Masonry */
+.amado-pro-catagory {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Toast notifications */
+.amado-toast {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 99999;
+    background-color: #131212;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-left: 4px solid #fbb710;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.amado-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cart-remove {
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
